@@ -13,7 +13,7 @@
 | **IRSwitch** | 🟢&nbsp;**Official** | [tech-will/IR-Switch](https://github.com/tech-will/IR-Switch/releases) | Supported since v1.00. |
 | **KeyX** | 🟢&nbsp;**Official** | [TOM-BadEN/KeyX](https://github.com/TOM-BadEN/KeyX/releases) | Supported since v1.2.6. |
 | **LaDeuda** | 🟢&nbsp;**Official** | [soykhaler/LaDeuda](https://github.com/soykhaler/LaDeuda/releases) | Supported since v1.0.0. |
-| **name** | 🟢&nbsp;**Official** | [ndeadly/MissionControl](https://github.com/ndeadly/MissionControl/releases) | Supported since v0.14.0. |
+| **MissionControl** | 🟢&nbsp;**Official** | [ndeadly/MissionControl](https://github.com/ndeadly/MissionControl/releases) | Supported since v0.14.0. |
 | **Moonlight Switch** | 🟢&nbsp;**Official** | [XITRIX/Moonlight-Switch](https://github.com/XITRIX/Moonlight-Switch/releases) | Supported since v1.3.4. |
 | **NX-Update-Checker** | 🟢&nbsp;**Official** | [16BitWonder/NX-Update-Checker](https://github.com/16BitWonder/NX-Update-Checker/releases) | Supported since v1.5.4.1. |
 | **NX-Fetch** | 🟢&nbsp;**Official** | [Xc987/NX-Fetch/](https://github.com/Xc987/NX-Fetch//releases) | Supported since 1.4.0. |
@@ -73,7 +73,7 @@
 | **nx-ovlloader** | 🟡&nbsp;**Unofficial** | [DefenderOfHyrule/nx-ovlloader](https://github.com/DefenderOfHyrule/nx-ovlloader/releases) | Recompiled by DefenderOfHyrule. |
 | **Fallout 1 CE** | 🟡&nbsp;**Unofficial** | [auggeythecat/fallout-ce-switch---Recompiled](https://github.com/auggeythecat/fallout-ce-switch---Recompiled/releases) | Recompiled by auggiethecat. |
 | **uae4all2** | 🟡&nbsp;**Unofficial** | [auggeythecat/uae4all2-Recompiled](https://github.com/auggeythecat/uae4all2-Recompiled/releases) | Recompiled by auggeythecat. |
-| **name** | 🟡&nbsp;**Unofficial** | [auggeythecat/sys-ftpd-Recompiled](https://github.com/auggeythecat/sys-ftpd-Recompiled/releases) | Recompiled by auggeythecat. |
+| **sys-ftpd** | 🟡&nbsp;**Unofficial** | [auggeythecat/sys-ftpd-Recompiled](https://github.com/auggeythecat/sys-ftpd-Recompiled/releases) | Recompiled by auggeythecat. |
 | **SwitchIdent** | 🟡&nbsp;**Unofficial** | [ELY3M/SwitchIdent](https://github.com/ELY3M/SwitchIdent/releases) | Recompiled by ELY3M. |
 | **ovl-sysmodules** | 🟡&nbsp;**Unofficial** | [exploitz86/ovl-sysmodules](https://github.com/exploitz86/ovl-sysmodules/releases) | Recompiled by exploitz86. |
 | **ipswitch** | 🟡&nbsp;**Unofficial** | [StevensND/ipswitch](https://github.com/StevensND/ipswitch/releases) | Recompiled by StevensND. |
