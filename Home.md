@@ -2,6 +2,7 @@
 ## If the app you want isn't here, feel free to request it!
 | App Name | Status | Download Link | Notes |
 | :--- | :--- | :--- | :--- |
+| **Retroarch** | 🟢&nbsp;**Official** | [https://buildbot.libretro.com/nightly/nintendo/switch/libnx/](https://buildbot.libretro.com/nightly/nintendo/switch/libnx/) | Supported since nightly. |
 | **Amiigo** | 🟢&nbsp;**Official** | [CompSciOrBust/Amiigo/](https://github.com/CompSciOrBust/Amiigo//releases) | Supported since 2.4.0. |
 | **BlockamokRemix** | 🟢&nbsp;**Official** | [Mode8fx/blockamok](https://github.com/Mode8fx/blockamok/releases) | Supported since v1.21. |
 | **Checkpoint** | 🟢&nbsp;**Official** | [BernardoGiordano/Checkpoint](https://github.com/BernardoGiordano/Checkpoint/releases) | Supported since 3.10.2. |
