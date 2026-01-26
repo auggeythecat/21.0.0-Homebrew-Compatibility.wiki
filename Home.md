@@ -67,6 +67,7 @@
 | **NXInput** | 🟢&nbsp;**Official** | [Vins98/NXInput](https://github.com/Vins98/NXInput/releases) | Supported since 1.0.0. |
 | **sys-tune** | 🟢&nbsp;**Official** | [HookedBehemoth/sys-tune](https://github.com/HookedBehemoth/sys-tune/releases) | Supported since 2.1.0-beta.1. |
 | **sys-con** | 🟢&nbsp;**Official** | [o0Zz/sys-con](https://github.com/o0Zz/sys-con/releases) | Supported since v1.6.0. |
+| **sys-clk** | 🟢&nbsp;**Official** | [retronx-team/sys-clk/](https://github.com/retronx-team/sys-clk//releases) | Supported since 2.0.1. |
 | **sysdvr-overlay** | 🟢&nbsp;**Official** | [Hartie95/sysdvr-overlay](https://github.com/Hartie95/sysdvr-overlay/releases) | Supported since 6.2.2. |
 | **uLaunch** | 🟢&nbsp;**Official** | [XorTroll/uLaunch](https://github.com/XorTroll/uLaunch/releases) | Supported since 1.2.2. |
 | **wiliwili** | 🟢&nbsp;**Official** | [xfangfang/wiliwili](https://github.com/xfangfang/wiliwili/releases) | Supported since v1.5.3. |
