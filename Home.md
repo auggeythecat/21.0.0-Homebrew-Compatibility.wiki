@@ -96,3 +96,4 @@
 | **CaptureSight** | 🟡&nbsp;**Unofficial** | [Insektaure/CaptureSight](https://github.com/Insektaure/CaptureSight/releases) | Recompiled by Insektaure. |
 | **AmiiboGenerator** | 🟡&nbsp;**Unofficial** | [yusufakg/AmiiboGenerator](https://github.com/yusufakg/AmiiboGenerator/releases) | Recompiled by yusufakg. |
 | **2Planes_SWITCH** | 🟡&nbsp;**Unofficial** | [Leerz/2Planes_SWITCH](https://github.com/Leerz/2Planes_SWITCH/releases) | Recompiled by Leerz. |
+| **MasterVolume** | 🟡&nbsp;**Unofficial** | [auggeythecat/MasterVolume_recomp](https://github.com/auggeythecat/MasterVolume_recomp/releases) | Recompiled by auggiethecat. |
