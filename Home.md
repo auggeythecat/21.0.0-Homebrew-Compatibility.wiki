@@ -71,6 +71,7 @@
 | **sysdvr-overlay** | 🟢&nbsp;**Official** | [Hartie95/sysdvr-overlay](https://github.com/Hartie95/sysdvr-overlay/releases) | Supported since 6.2.2. |
 | **uLaunch** | 🟢&nbsp;**Official** | [XorTroll/uLaunch](https://github.com/XorTroll/uLaunch/releases) | Supported since 1.2.2. |
 | **wiliwili** | 🟢&nbsp;**Official** | [xfangfang/wiliwili](https://github.com/xfangfang/wiliwili/releases) | Supported since v1.5.3. |
+| **2ship2harkinian** | 🟢&nbsp;**Official** | [HarbourMasters/2ship2harkinian](https://github.com/HarbourMasters/2ship2harkinian/releases) | Supported since Mion Charlie 3.0.2. |
 | **Tesla-Menu** | 🟡&nbsp;**Unofficial** | [DefenderOfHyrule/Tesla-Menu](https://github.com/DefenderOfHyrule/Tesla-Menu/releases) | Recompiled by DefenderOfHyrule. |
 | **nx-ovlloader** | 🟡&nbsp;**Unofficial** | [DefenderOfHyrule/nx-ovlloader](https://github.com/DefenderOfHyrule/nx-ovlloader/releases) | Recompiled by DefenderOfHyrule. |
 | **Fallout 1 CE** | 🟡&nbsp;**Unofficial** | [auggeythecat/fallout-ce-switch---Recompiled](https://github.com/auggeythecat/fallout-ce-switch---Recompiled/releases) | Recompiled by auggiethecat. |
