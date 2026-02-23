@@ -36,6 +36,7 @@
 | **ShoWiFi** | 🟢&nbsp;**Official** | [vgmoose/ShoWiFi](https://github.com/vgmoose/ShoWiFi/releases) | Supported since 1.2. |
 | **Simple Mod Alchemist** | 🟢&nbsp;**Official** | [gtiersma/Simple_Mod_Alchemist](https://github.com/gtiersma/Simple_Mod_Alchemist/releases) | Supported since v1.0.1. |
 | **Simple Mod Downloader** | 🟢&nbsp;**Official** | [PoloNX/SimpleModDownloader](https://github.com/PoloNX/SimpleModDownloader/releases) | Supported since 2.3.0. |
+| **SimpleModManager** | 🟢&nbsp;**Official** | [nadrino/SimpleModManager](https://github.com/nadrino/SimpleModManager/releases) | Supported since latest. |
 | **Status Monitor Overlay** | 🟢&nbsp;**Official** | [masagrator/Status-Monitor-Overlay](https://github.com/masagrator/Status-Monitor-Overlay/releases) | Supported since 1.3.2. |
 | **SuDokuL** | 🟢&nbsp;**Official** | [Mode8fx/SuDokuL](https://github.com/Mode8fx/SuDokuL/releases) | Supported since v1.43. |
 | **Switch_90DNS_tester** | 🟢&nbsp;**Official** | [meganukebmp/Switch_90DNS_tester](https://github.com/meganukebmp/Switch_90DNS_tester/releases) | Supported since v1.0.4. |
@@ -87,7 +88,6 @@
 | **hb-appstore** | 🟡&nbsp;**Unofficial** | [DefenderOfHyrule/hb-appstore](https://github.com/DefenderOfHyrule/hb-appstore/releases) | Recompiled by DefenderOfHyrule. |
 | **TsVitch** | 🟡&nbsp;**Unofficial** | [giovannimirulla/TsVitch](https://github.com/giovannimirulla/TsVitch/releases) | Recompiled by giovannimirulla. |
 | **SwitchWave** | 🟡&nbsp;**Unofficial** | [auggeythecat/SwitchWave](https://www.github.com/auggeythecat/SwitchWave/releases) | Recompiled by auggiethecat. |
-| **SimpleModManager** | 🟡&nbsp;**Unofficial** | [DefenderOfHyrule/SimpleModManager](https://github.com/DefenderOfHyrule/SimpleModManager/releases) | Recompiled by DefenderOfHyrule. |
 | **PowerToolsNX** | 🟡&nbsp;**Unofficial** | [ELY3M/PowerToolsNX---modded-by-ELY-M](https://github.com/ELY3M/PowerToolsNX---modded-by-ELY-M/releases) | Recompiled by ELY3M. |
 | **NXGallery** | 🟡&nbsp;**Unofficial** | [DefenderOfHyrule/NXGallery](https://github.com/DefenderOfHyrule/NXGallery/releases) | Recompiled by DefenderOfHyrule. |
 | **NX-Shell** | 🟡&nbsp;**Unofficial** | [DefenderOfHyrule/NX-Shell](https://github.com/DefenderOfHyrule/NX-Shell/releases) | Recompiled by DefenderOfHyrule. |
