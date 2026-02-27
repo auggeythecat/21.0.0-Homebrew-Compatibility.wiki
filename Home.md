@@ -23,6 +23,7 @@
 | **NX-Save-Sync** | 🟢&nbsp;**Official** | [Xc987/NX-Save-Sync](https://github.com/Xc987/NX-Save-Sync/releases) | Supported since 2.3.0. |
 | **SwitchThemeInjector** | 🟢&nbsp;**Official** | [exelix11/SwitchThemeInjector](https://github.com/exelix11/SwitchThemeInjector/releases) | Supported since 4.8.3. |
 | **nzportable** | 🟢&nbsp;**Official** | [nzp-team/nzportable](https://github.com/nzp-team/nzportable/releases) | Supported since 2.0.0. |
+| **ReverseNX-RT** | 🟢&nbsp;**Official** | [masagrator/ReverseNX-RT](https://github.com/masagrator/ReverseNX-RT/releases) | Supported since 2.2.1. |
 | **Neumann** | 🟢&nbsp;**Official** | [turtle-insect/Neumann/](https://github.com/turtle-insect/Neumann//releases) | Supported since 0.0.30-2. |
 | **NooDS** | 🟢&nbsp;**Official** | [Hydr8gon/NooDS](https://github.com/Hydr8gon/NooDS/releases) | Supported since Rolling Release. |
 | **ONScripter-NX** | 🟢&nbsp;**Official** | [clamintus/ONScripter-NX](https://github.com/clamintus/ONScripter-NX/releases) | Supported since 0.3.1. |
@@ -35,10 +36,12 @@
 | **ScratchEverywhere** | 🟢&nbsp;**Official** | [ScratchEverywhere/ScratchEverywhere/](https://github.com/ScratchEverywhere/ScratchEverywhere//releases) | Supported since 29. |
 | **ShoWiFi** | 🟢&nbsp;**Official** | [vgmoose/ShoWiFi](https://github.com/vgmoose/ShoWiFi/releases) | Supported since 1.2. |
 | **Simple Mod Alchemist** | 🟢&nbsp;**Official** | [gtiersma/Simple_Mod_Alchemist](https://github.com/gtiersma/Simple_Mod_Alchemist/releases) | Supported since v1.0.1. |
+| **bbloc** | 🟢&nbsp;**Official** | [notnotme/bbloc](https://github.com/notnotme/bbloc/releases) | Supported since Alpha 4. |
 | **Simple Mod Downloader** | 🟢&nbsp;**Official** | [PoloNX/SimpleModDownloader](https://github.com/PoloNX/SimpleModDownloader/releases) | Supported since 2.3.0. |
 | **SimpleModManager** | 🟢&nbsp;**Official** | [nadrino/SimpleModManager](https://github.com/nadrino/SimpleModManager/releases) | Supported since latest. |
 | **Status Monitor Overlay** | 🟢&nbsp;**Official** | [masagrator/Status-Monitor-Overlay](https://github.com/masagrator/Status-Monitor-Overlay/releases) | Supported since 1.3.2. |
 | **SuDokuL** | 🟢&nbsp;**Official** | [Mode8fx/SuDokuL](https://github.com/Mode8fx/SuDokuL/releases) | Supported since v1.43. |
+| **Gamecard-Installer-NX** | 🟢&nbsp;**Official** | [DefenderOfHyrule/Gamecard-Installer-NX](https://github.com/DefenderOfHyrule/Gamecard-Installer-NX/releases) | Supported since 2.0.7. |
 | **Switch_90DNS_tester** | 🟢&nbsp;**Official** | [meganukebmp/Switch_90DNS_tester](https://github.com/meganukebmp/Switch_90DNS_tester/releases) | Supported since v1.0.4. |
 | **SwitchFin** | 🟢&nbsp;**Official** | [dragonflylee/switchfin](https://github.com/dragonflylee/switchfin/releases) | Supported since 0.7.7. |
 | **SysDVR** | 🟢&nbsp;**Official** | [exelix11/SysDVR](https://github.com/exelix11/SysDVR/releases) | Supported since 6.2.2. |
@@ -53,6 +56,7 @@
 | **fastCFWswitch** | 🟢&nbsp;**Official** | [Hartie95/fastCFWswitch](https://github.com/Hartie95/fastCFWswitch/releases) | Supported since v1.3.2. |
 | **ftpd** | 🟢&nbsp;**Official** | [mtheall/ftpd](https://github.com/mtheall/ftpd/releases) | Supported since v3.2.1. |
 | **nxdumptool** | 🟢&nbsp;**Official** | [DarkMatterCore/nxdumptool](https://github.com/DarkMatterCore/nxdumptool/releases) | Supported since rewrite. |
+| **totk-unexplorered** | 🟢&nbsp;**Official** | [lud99/totk-unexplored/](https://github.com/lud99/totk-unexplored//releases) | Supported since 1.0.4. |
 | **JKSV** | 🟢&nbsp;**Official** | [J-D-K/JKSV](https://github.com/J-D-K/JKSV/releases) | Supported since 11/16/2025. |
 | **ldn_mitm** | 🟢&nbsp;**Official** | [DefenderOfHyrule/ldn_mitm](https://github.com/DefenderOfHyrule/ldn_mitm/releases) | Supported since v1.20.2. |
 | **mgba** | 🟢&nbsp;**Official** | [mgba-emu/mgba/](https://github.com/mgba-emu/mgba//releases) | Supported since 0.10.5. |
@@ -84,10 +88,11 @@
 | **ftpsrv** | 🟡&nbsp;**Unofficial** | [ELY3M/ftpsrv](https://github.com/ELY3M/ftpsrv/releases) | Recompiled by ELY3M. |
 | **eBookReaderSwitch** | 🟡&nbsp;**Unofficial** | [DefenderOfHyrule/eBookReaderSwitch](https://github.com/DefenderOfHyrule/eBookReaderSwitch/releases) | Recompiled by DefenderOfHyrule. |
 | **botw-unexplored** | 🟡&nbsp;**Unofficial** | [DefenderOfHyrule/botw-unexplored](https://github.com/DefenderOfHyrule/botw-unexplored/releases) | Recompiled by DefenderOfHyrule. |
-| **totk-unexplored** | 🟡&nbsp;**Unofficial** | [DefenderOfHyrule/totk-unexplored/](https://github.com/DefenderOfHyrule/totk-unexplored//releases) | Recompiled by DefenderOfHyrule. |
 | **hb-appstore** | 🟡&nbsp;**Unofficial** | [DefenderOfHyrule/hb-appstore](https://github.com/DefenderOfHyrule/hb-appstore/releases) | Recompiled by DefenderOfHyrule. |
+| **TriPlayer** | 🟡&nbsp;**Unofficial** | [DefenderOfHyrule/TriPlayer](https://github.com/DefenderOfHyrule/TriPlayer/releases) | Recompiled by DefenderOfHyrule. |
 | **TsVitch** | 🟡&nbsp;**Unofficial** | [giovannimirulla/TsVitch](https://github.com/giovannimirulla/TsVitch/releases) | Recompiled by giovannimirulla. |
 | **SwitchWave** | 🟡&nbsp;**Unofficial** | [auggeythecat/SwitchWave](https://www.github.com/auggeythecat/SwitchWave/releases) | Recompiled by auggiethecat. |
+| **vgedit** | 🟡&nbsp;**Unofficial** | [auggeythecat/vgedit](https://github.com/auggeythecat/vgedit/releases) | Recompiled by auggiethecat. |
 | **PowerToolsNX** | 🟡&nbsp;**Unofficial** | [ELY3M/PowerToolsNX---modded-by-ELY-M](https://github.com/ELY3M/PowerToolsNX---modded-by-ELY-M/releases) | Recompiled by ELY3M. |
 | **NXGallery** | 🟡&nbsp;**Unofficial** | [DefenderOfHyrule/NXGallery](https://github.com/DefenderOfHyrule/NXGallery/releases) | Recompiled by DefenderOfHyrule. |
 | **NX-Shell** | 🟡&nbsp;**Unofficial** | [DefenderOfHyrule/NX-Shell](https://github.com/DefenderOfHyrule/NX-Shell/releases) | Recompiled by DefenderOfHyrule. |
