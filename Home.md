@@ -27,6 +27,7 @@
 | **Neumann** | 🟢&nbsp;**Official** | [turtle-insect/Neumann/](https://github.com/turtle-insect/Neumann//releases) | Supported since 0.0.30-2. |
 | **NooDS** | 🟢&nbsp;**Official** | [Hydr8gon/NooDS](https://github.com/Hydr8gon/NooDS/releases) | Supported since Rolling Release. |
 | **ONScripter-NX** | 🟢&nbsp;**Official** | [clamintus/ONScripter-NX](https://github.com/clamintus/ONScripter-NX/releases) | Supported since 0.3.1. |
+| **kagetsu_tohya** | 🟢&nbsp;**Official** | [clamintus/ONScripter-NX](https://github.com/clamintus/ONScripter-NX/releases) | Supported since 0.3.1. |
 | **QuickNTP** | 🟢&nbsp;**Official** | [nedex/QuickNTP](https://github.com/nedex/QuickNTP/releases) | Supported since 1.6.0. |
 | **RingRacers** | 🟢&nbsp;**Official** | [Craftyawesome/RingRacers-Switch](https://github.com/Craftyawesome/RingRacers-Switch/releases) | Supported since 2.4 r2. |
 | **SPRV** | 🟢&nbsp;**Official** | [m4st3rP/Switch-Play-Statistics-Viewer](https://github.com/m4st3rP/Switch-Play-Statistics-Viewer/releases) | Supported since 5. |
