@@ -26,6 +26,7 @@
 | **MilkyTrackerNX** | 🟢&nbsp;**Official** | [retronx-team/MilkyTrackerNX](https://github.com/retronx-team/MilkyTrackerNX/releases) | Supported since v1.2.0-nx6. |
 | **Mission Control** | 🟢&nbsp;**Official** | [ndeadly/MissionControl](https://github.com/ndeadly/MissionControl/releases) | Supported since v0.14.0. |
 | **Moonlight-Switch** | 🟢&nbsp;**Official** | [XITRIX/Moonlight-Switch](https://github.com/XITRIX/Moonlight-Switch/releases) | Supported since v1.3.4. |
+| **Nazi Zombies: Portable** | 🟢&nbsp;**Official** | [nzp-team/nzportable](https://github.com/nzp-team/nzportable/releases) | Supported since 2.0.0. |
 | **Neumann** | 🟢&nbsp;**Official** | [turtle-insect/Neumann](https://github.com/turtle-insect/Neumann/releases) | Supported since 0.0.30-2. |
 | **NooDS** | 🟢&nbsp;**Official** | [Hydr8gon/NooDS](https://github.com/Hydr8gon/NooDS/releases) | Supported since Rolling Release. |
 | **nso-icon-tool** | 🟢&nbsp;**Official** | [dslatt/nso-icon-tool](https://github.com/dslatt/nso-icon-tool/releases) | Supported since v0.4.5. |
@@ -38,7 +39,6 @@
 | **NX-Save-Sync** | 🟢&nbsp;**Official** | [Xc987/NX-Save-Sync](https://github.com/Xc987/NX-Save-Sync/releases) | Supported since 2.3.0. |
 | **NXThemes Installer** | 🟢&nbsp;**Official** | [exelix11/SwitchThemeInjector](https://github.com/exelix11/SwitchThemeInjector/releases) | Supported since 2.8.3. |
 | **NX-Update-Checker** | 🟢&nbsp;**Official** | [16BitWonder/NX-Update-Checker](https://github.com/16BitWonder/NX-Update-Checker/releases) | Supported since v1.5.4.1. |
-| **Nazi Zombies: Portable** | 🟢&nbsp;**Official** | [nzp-team/nzportable](https://github.com/nzp-team/nzportable/releases) | Supported since 2.0.0. |
 | **ONScripter-NX** | 🟢&nbsp;**Official** | [clamintus/ONScripter-NX](https://github.com/clamintus/ONScripter-NX/releases) | Supported since 0.3.1. |
 | **pEMU** | 🟢&nbsp;**Official** | [Cpasjuste/pemu](https://github.com/Cpasjuste/pemu/releases) | Supported since 7.0. |
 | **pkDex** | 🟢&nbsp;**Official** | [Insektaure/pkDex](https://github.com/Insektaure/pkDex/releases) | Supported since v1.5.2. |
@@ -63,10 +63,10 @@
 | **Switch 90DNS Tester** | 🟢&nbsp;**Official** | [meganukebmp/Switch_90DNS_tester](https://github.com/meganukebmp/Switch_90DNS_tester/releases) | Supported since v1.0.4. |
 | **Switchfin** | 🟢&nbsp;**Official** | [dragonflylee/switchfin](https://github.com/dragonflylee/switchfin/releases) | Supported since 0.7.7. |
 | **SwitchTime** | 🟢&nbsp;**Official** | [3096/switch-time](https://github.com/3096/switch-time/releases) | Supported since 0.1.6. |
-| **SysDVR** | 🟢&nbsp;**Official** | [exelix11/SysDVR](https://github.com/exelix11/SysDVR/releases) | Supported since 6.2.2. |
-| **SysDVR Overlay** | 🟢&nbsp;**Official** | [Hartie95/sysdvr-overlay](https://github.com/Hartie95/sysdvr-overlay/releases) | Supported since v1.0.14. |
 | **sys-clk** | 🟢&nbsp;**Official** | [retronx-team/sys-clk](https://github.com/retronx-team/sys-clk/releases) | Supported since 2.0.1. |
 | **sys-con** | 🟢&nbsp;**Official** | [o0Zz/sys-con](https://github.com/o0Zz/sys-con/releases) | Supported since v1.6.0. |
+| **SysDVR** | 🟢&nbsp;**Official** | [exelix11/SysDVR](https://github.com/exelix11/SysDVR/releases) | Supported since 6.2.2. |
+| **SysDVR Overlay** | 🟢&nbsp;**Official** | [Hartie95/sysdvr-overlay](https://github.com/Hartie95/sysdvr-overlay/releases) | Supported since v1.0.14. |
 | **sys-tune** | 🟢&nbsp;**Official** | [HookedBehemoth/sys-tune](https://github.com/HookedBehemoth/sys-tune/releases) | Supported since 2.1.0-beta.1. |
 | **Tetris Overlay** | 🟢&nbsp;**Official** | [ppkantorski/Tetris-Overlay](https://github.com/ppkantorski/Tetris-Overlay/releases) | Supported since 0.4.1. |
 | **themezer-nx** | 🟢&nbsp;**Official** | [suchmememanyskill/themezer-nx](https://github.com/suchmememanyskill/themezer-nx/releases) | Supported since 2.0.3. |
