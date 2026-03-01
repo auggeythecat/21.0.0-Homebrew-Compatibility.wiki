@@ -73,6 +73,7 @@
 | **TotK Unexplored** | 🟢&nbsp;**Official** | [lud99/totk-unexplored](https://github.com/lud99/totk-unexplored/releases) | Supported since v1.0.4. |
 | **Trogdor: Reburninated** | 🟢&nbsp;**Official** | [Mode8fx/Trogdor-Reburninated](https://github.com/Mode8fx/Trogdor-Reburninated/releases) | Supported since v2.32. |
 | **Tsukihime** | 🟢&nbsp;**Official** | [clamintus/ONScripter-NX](https://github.com/clamintus/ONScripter-NX/releases) | Supported since 0.3.1. |
+| **TsVitch** | 🟢&nbsp;**Official** | [giovannimirulla/TsVitch](https://github.com/giovannimirulla/TsVitch/releases) | Supported since 0.3.0. |
 | **Turnips** | 🟢&nbsp;**Official** | [averne/Turnips](https://github.com/averne/Turnips/releases) | Supported since v1.7.5. |
 | **uLaunch** | 🟢&nbsp;**Official** | [XorTroll/uLaunch](https://github.com/XorTroll/uLaunch/releases) | Supported since 1.2.2. |
 | **Ultrahand Overlay** | 🟢&nbsp;**Official** | [ppkantorski/Ultrahand-Overlay](https://github.com/ppkantorski/Ultrahand-Overlay/releases) | Supported since 2.18. |
@@ -101,6 +102,5 @@
 | **sys-ftpd** | 🟡&nbsp;**Unofficial** | [auggeythecat/sys-ftpd-Recompiled](https://github.com/auggeythecat/sys-ftpd-Recompiled/releases) | Recompiled by auggeythecat. |
 | **Tesla-Menu** | 🟡&nbsp;**Unofficial** | [DefenderOfHyrule/Tesla-Menu](https://github.com/DefenderOfHyrule/Tesla-Menu/releases) | Recompiled by DefenderOfHyrule. |
 | **TriPlayer** | 🟡&nbsp;**Unofficial** | [DefenderOfHyrule/TriPlayer](https://github.com/DefenderOfHyrule/TriPlayer/releases) | Recompiled by DefenderOfHyrule. |
-| **TsVitch** | 🟢&nbsp;**Official** | [giovannimirulla/TsVitch](https://github.com/giovannimirulla/TsVitch/releases) | Supported since 0.3.0. |
 | **uae4all2** | 🟡&nbsp;**Unofficial** | [auggeythecat/uae4all2-Recompiled](https://github.com/auggeythecat/uae4all2-Recompiled/releases) | Recompiled by auggeythecat. |
 | **vgedit** | 🟡&nbsp;**Unofficial** | [auggeythecat/vgedit](https://github.com/auggeythecat/vgedit/releases) | Recompiled by auggiethecat. |
