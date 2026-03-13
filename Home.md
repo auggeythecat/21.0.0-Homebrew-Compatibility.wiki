@@ -12,6 +12,7 @@
 | **emuiibo** | 🟢&nbsp;**Official** | [XorTroll/emuiibo](https://github.com/XorTroll/emuiibo/releases) | Supported since 1.1.2. |
 | **fastCFWswitch** | 🟢&nbsp;**Official** | [Hartie95/fastCFWswitch](https://github.com/Hartie95/fastCFWswitch/releases) | Supported since v1.3.2. |
 | **Fireplace-NX** | 🟢&nbsp;**Official** | [ELY3M/Fireplace-NX](https://github.com/ELY3M/Fireplace-NX/releases) | Supported since #3. |
+| **Fizeau** | 🟢&nbsp;**Official** | [averne/Fizeau](https://github.com/averne/Fizeau/releases) | Supported since v2.8.2. |
 | **FPSLocker** | 🟢&nbsp;**Official** | [masagrator/FPSLocker](https://github.com/masagrator/FPSLocker/releases) | Supported since 3.1.0. |
 | **ftpd** | 🟢&nbsp;**Official** | [mtheall/ftpd](https://github.com/mtheall/ftpd/releases) | Supported since v3.2.1. |
 | **Gamecard-Installer-NX** | 🟢&nbsp;**Official** | [DefenderOfHyrule/Gamecard-Installer-NX](https://github.com/DefenderOfHyrule/Gamecard-Installer-NX/releases) | Supported since 2.0.7. |
@@ -63,6 +64,7 @@
 | **Switch 90DNS Tester** | 🟢&nbsp;**Official** | [meganukebmp/Switch_90DNS_tester](https://github.com/meganukebmp/Switch_90DNS_tester/releases) | Supported since v1.0.4. |
 | **Switchfin** | 🟢&nbsp;**Official** | [dragonflylee/switchfin](https://github.com/dragonflylee/switchfin/releases) | Supported since 0.7.7. |
 | **SwitchTime** | 🟢&nbsp;**Official** | [3096/switch-time](https://github.com/3096/switch-time/releases) | Supported since 0.1.6. |
+| **sys-botbase** | 🟢&nbsp;**Official** | [olliz0r/sys-botbase](https://github.com/olliz0r/sys-botbase/releases) | Supported since v2.41. |
 | **sys-clk** | 🟢&nbsp;**Official** | [retronx-team/sys-clk](https://github.com/retronx-team/sys-clk/releases) | Supported since 2.0.1. |
 | **sys-con** | 🟢&nbsp;**Official** | [o0Zz/sys-con](https://github.com/o0Zz/sys-con/releases) | Supported since v1.6.0. |
 | **SysDVR** | 🟢&nbsp;**Official** | [exelix11/SysDVR](https://github.com/exelix11/SysDVR/releases) | Supported since 6.2.2. |
