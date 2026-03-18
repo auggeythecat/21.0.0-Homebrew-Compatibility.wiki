@@ -40,6 +40,7 @@
 | **NX-Save-Sync** | 🟢&nbsp;**Official** | [Xc987/NX-Save-Sync](https://github.com/Xc987/NX-Save-Sync/releases) | Supported since 2.3.0. |
 | **NXThemes Installer** | 🟢&nbsp;**Official** | [exelix11/SwitchThemeInjector](https://github.com/exelix11/SwitchThemeInjector/releases) | Supported since 2.8.3. |
 | **NX-Update-Checker** | 🟢&nbsp;**Official** | [16BitWonder/NX-Update-Checker](https://github.com/16BitWonder/NX-Update-Checker/releases) | Supported since v1.5.4.1. |
+| **odyssey-downgrade** | 🟢&nbsp;**Official** | [Istador/odyssey-downgrade/](https://github.com/Istador/odyssey-downgrade//releases) | Supported since v2.0.5. |
 | **ONScripter-NX** | 🟢&nbsp;**Official** | [clamintus/ONScripter-NX](https://github.com/clamintus/ONScripter-NX/releases) | Supported since 0.3.1. |
 | **pEMU** | 🟢&nbsp;**Official** | [Cpasjuste/pemu](https://github.com/Cpasjuste/pemu/releases) | Supported since 7.0. |
 | **pkDex** | 🟢&nbsp;**Official** | [Insektaure/pkDex](https://github.com/Insektaure/pkDex/releases) | Supported since v1.5.2. |
