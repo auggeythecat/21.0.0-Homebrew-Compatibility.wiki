@@ -97,6 +97,7 @@
 | **NXGallery** | 🟡&nbsp;**Unofficial** | [DefenderOfHyrule/NXGallery](https://github.com/DefenderOfHyrule/NXGallery/releases) | Recompiled by DefenderOfHyrule. |
 | **nx-ovlloader** | 🟡&nbsp;**Unofficial** | [DefenderOfHyrule/nx-ovlloader](https://github.com/DefenderOfHyrule/nx-ovlloader/releases) | Recompiled by DefenderOfHyrule. |
 | **N-Xplorer** | 🟡&nbsp;**Unofficial** | [Craftyawesome/N-Xplorer](https://github.com/Craftyawesome/N-Xplorer/releases) | Recompiled by Craftyawesome. |
+| **NX-FanControl-recomp** | 🟡&nbsp;**Unofficial** | [auggeythecat/NX-FanControl-recomp](https://github.com/auggeythecat/NX-FanControl-recomp/releases) | Recompiled by auggeythecat. |
 | **NX-Shell** | 🟡&nbsp;**Unofficial** | [DefenderOfHyrule/NX-Shell](https://github.com/DefenderOfHyrule/NX-Shell/releases) | Recompiled by DefenderOfHyrule. |
 | **ovlSysmodule** | 🟡&nbsp;**Unofficial** | [exploitz86/ovl-sysmodules](https://github.com/exploitz86/ovl-sysmodules/releases) | Recompiled by exploitz86. |
 | **PowerToolsNX** | 🟡&nbsp;**Unofficial** | [ELY3M/PowerToolsNX---modded-by-ELY-M](https://github.com/ELY3M/PowerToolsNX---modded-by-ELY-M/releases) | Recompiled by ELY3M. |
