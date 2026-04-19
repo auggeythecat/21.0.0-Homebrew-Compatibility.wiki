@@ -94,6 +94,7 @@
 | **IPSwitch** | 🟡&nbsp;**Unofficial** | [StevensND/ipswitch](https://github.com/StevensND/ipswitch/releases) | Recompiled by StevensND. |
 | **JellyCar** | 🟡&nbsp;**Unofficial** | [Common-Leap/JellyCar](https://github.com/Common-Leap/JellyCar/releases) | Recompiled by CommonLeap. |
 | **MasterVolume** | 🟡&nbsp;**Unofficial** | [auggeythecat/MasterVolume_recomp](https://github.com/auggeythecat/MasterVolume_recomp/releases) | Recompiled by auggiethecat. |
+| **MelonDS** | 🟡&nbsp;**Unofficial** | [DefenderOfHyrule/melonDS/](https://github.com/DefenderOfHyrule/melonDS//releases) | Recompiled by DefenderOfHyrule. |
 | **NXGallery** | 🟡&nbsp;**Unofficial** | [DefenderOfHyrule/NXGallery](https://github.com/DefenderOfHyrule/NXGallery/releases) | Recompiled by DefenderOfHyrule. |
 | **nx-ovlloader** | 🟡&nbsp;**Unofficial** | [DefenderOfHyrule/nx-ovlloader](https://github.com/DefenderOfHyrule/nx-ovlloader/releases) | Recompiled by DefenderOfHyrule. |
 | **N-Xplorer** | 🟡&nbsp;**Unofficial** | [Craftyawesome/N-Xplorer](https://github.com/Craftyawesome/N-Xplorer/releases) | Recompiled by Craftyawesome. |
