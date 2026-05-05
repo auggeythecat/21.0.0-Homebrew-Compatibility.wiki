@@ -25,6 +25,7 @@
 | **ldn_mitm** | 🟢&nbsp;**Official** | [DefenderOfHyrule/ldn_mitm](https://github.com/DefenderOfHyrule/ldn_mitm/releases) | Supported since v1.20.2. |
 | **mGBA** | 🟢&nbsp;**Official** | [mgba-emu/mgba/](https://github.com/mgba-emu/mgba//releases) | Supported since 0.10.5. |
 | **MilkyTrackerNX** | 🟢&nbsp;**Official** | [retronx-team/MilkyTrackerNX](https://github.com/retronx-team/MilkyTrackerNX/releases) | Supported since v1.2.0-nx6. |
+| **MiiPort** | 🟢&nbsp;**Official** | [Genwald/MiiPort](https://github.com/Genwald/MiiPort/releases) | Supported since 0.1.2. |
 | **Mission Control** | 🟢&nbsp;**Official** | [ndeadly/MissionControl](https://github.com/ndeadly/MissionControl/releases) | Supported since v0.14.0. |
 | **Moonlight-Switch** | 🟢&nbsp;**Official** | [XITRIX/Moonlight-Switch](https://github.com/XITRIX/Moonlight-Switch/releases) | Supported since v1.3.4. |
 | **Nazi Zombies: Portable** | 🟢&nbsp;**Official** | [nzp-team/nzportable](https://github.com/nzp-team/nzportable/releases) | Supported since 2.0.0. |
@@ -91,15 +92,18 @@
 | **Fallout Community Edition - Switch** | 🟡&nbsp;**Unofficial** | [auggeythecat/fallout-ce-switch---Recompiled](https://github.com/auggeythecat/fallout-ce-switch---Recompiled/releases) | Recompiled by auggiethecat. |
 | **ftpsrv** | 🟡&nbsp;**Unofficial** | [ELY3M/ftpsrv](https://github.com/ELY3M/ftpsrv/releases) | Recompiled by ELY3M. |
 | **Homebrew App Store** | 🟡&nbsp;**Unofficial** | [DefenderOfHyrule/hb-appstore](https://github.com/DefenderOfHyrule/hb-appstore/releases) | Recompiled by DefenderOfHyrule. |
+| **Homebrew Details** | 🟡&nbsp;**Unofficial** | [auggeythecat/Homebrew-Details--recomp](https://github.com/auggeythecat/Homebrew-Details--recomp/releases) | Recompiled by auggeythecat. |
 | **IPSwitch** | 🟡&nbsp;**Unofficial** | [StevensND/ipswitch](https://github.com/StevensND/ipswitch/releases) | Recompiled by StevensND. |
 | **JellyCar** | 🟡&nbsp;**Unofficial** | [Common-Leap/JellyCar](https://github.com/Common-Leap/JellyCar/releases) | Recompiled by CommonLeap. |
+| **lennytube** | 🟡&nbsp;**Unofficial** | [auggeythecat/lennytube--recomp/](https://github.com/auggeythecat/lennytube--recomp//releases) | Recompiled by auggeythecat. |
 | **MasterVolume** | 🟡&nbsp;**Unofficial** | [auggeythecat/MasterVolume_recomp](https://github.com/auggeythecat/MasterVolume_recomp/releases) | Recompiled by auggiethecat. |
 | **MelonDS** | 🟡&nbsp;**Unofficial** | [DefenderOfHyrule/melonDS/](https://github.com/DefenderOfHyrule/melonDS//releases) | Recompiled by DefenderOfHyrule. |
-| **NXGallery** | 🟡&nbsp;**Unofficial** | [DefenderOfHyrule/NXGallery](https://github.com/DefenderOfHyrule/NXGallery/releases) | Recompiled by DefenderOfHyrule. |
-| **nx-ovlloader** | 🟡&nbsp;**Unofficial** | [DefenderOfHyrule/nx-ovlloader](https://github.com/DefenderOfHyrule/nx-ovlloader/releases) | Recompiled by DefenderOfHyrule. |
 | **N-Xplorer** | 🟡&nbsp;**Unofficial** | [Craftyawesome/N-Xplorer](https://github.com/Craftyawesome/N-Xplorer/releases) | Recompiled by Craftyawesome. |
 | **NX-FanControl-recomp** | 🟡&nbsp;**Unofficial** | [auggeythecat/NX-FanControl-recomp](https://github.com/auggeythecat/NX-FanControl-recomp/releases) | Recompiled by auggeythecat. |
+| **nx-ovlloader** | 🟡&nbsp;**Unofficial** | [DefenderOfHyrule/nx-ovlloader](https://github.com/DefenderOfHyrule/nx-ovlloader/releases) | Recompiled by DefenderOfHyrule. |
 | **NX-Shell** | 🟡&nbsp;**Unofficial** | [DefenderOfHyrule/NX-Shell](https://github.com/DefenderOfHyrule/NX-Shell/releases) | Recompiled by DefenderOfHyrule. |
+| **NX-VVVVVV** | 🟡&nbsp;**Unofficial** | [auggeythecat/NX-VVVVVV--recomp](https://github.com/auggeythecat/NX-VVVVVV--recomp/releases) | Recompiled by auggeythecat. |
+| **NXGallery** | 🟡&nbsp;**Unofficial** | [DefenderOfHyrule/NXGallery](https://github.com/DefenderOfHyrule/NXGallery/releases) | Recompiled by DefenderOfHyrule. |
 | **ovlSysmodule** | 🟡&nbsp;**Unofficial** | [exploitz86/ovl-sysmodules](https://github.com/exploitz86/ovl-sysmodules/releases) | Recompiled by exploitz86. |
 | **PowerToolsNX** | 🟡&nbsp;**Unofficial** | [ELY3M/PowerToolsNX---modded-by-ELY-M](https://github.com/ELY3M/PowerToolsNX---modded-by-ELY-M/releases) | Recompiled by ELY3M. |
 | **SwitchIdent** | 🟡&nbsp;**Unofficial** | [ELY3M/SwitchIdent](https://github.com/ELY3M/SwitchIdent/releases) | Recompiled by ELY3M. |
