@@ -15,7 +15,6 @@
 | **Fizeau** | 🟢&nbsp;**Official** | [averne/Fizeau](https://github.com/averne/Fizeau/releases) | Supported since v2.8.2. |
 | **FPSLocker** | 🟢&nbsp;**Official** | [masagrator/FPSLocker](https://github.com/masagrator/FPSLocker/releases) | Supported since 3.1.0. |
 | **ftpd** | 🟢&nbsp;**Official** | [mtheall/ftpd](https://github.com/mtheall/ftpd/releases) | Supported since v3.2.1. |
-| **Gamecard-Installer-NX** | 🟢&nbsp;**Official** | [DefenderOfHyrule/Gamecard-Installer-NX](https://github.com/DefenderOfHyrule/Gamecard-Installer-NX/releases) | Supported since 2.0.7. |
 | **Goldleaf** | 🟢&nbsp;**Official** | [XorTroll/Goldleaf](https://github.com/XorTroll/Goldleaf/releases) | Supported since 1.2.0. |
 | **IR-Switch** | 🟢&nbsp;**Official** | [tech-will/IR-Switch](https://github.com/tech-will/IR-Switch/releases) | Supported since v1.00. |
 | **JKSV** | 🟢&nbsp;**Official** | [J-D-K/JKSV](https://github.com/J-D-K/JKSV/releases) | Supported since 11/16/2025. |
